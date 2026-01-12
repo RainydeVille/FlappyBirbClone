@@ -51,7 +51,7 @@ The game demonstrates:
 
 1. Clone the repository:
    ```bash
-   git clone [<repo-url>](https://github.com/RainydeVille/FlappyBirbClone.git)
+   git clone https://github.com/RainydeVille/FlappyBirbClone.git
    ```
 2. Open index.html in your browser (or run a local server for Phaser).
 3. Make sure the assets folder with images is in the same directory as your HTML file.
