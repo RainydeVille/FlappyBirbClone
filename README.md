@@ -1,5 +1,7 @@
 # Side-Scroller Bird Game (Phaser)
 
+Click here to play the game online: [Play Now](https://rainydeville.github.io/FlappyBirbClone/)
+
 ## Table of Contents
 
 - [Side-Scroller Bird Game (Phaser)](#side-scroller-bird-game-phaser)
